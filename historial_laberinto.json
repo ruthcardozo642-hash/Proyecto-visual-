@@ -1,0 +1,20 @@
+[
+    {
+        "fecha": "2025-12-12 22:49:22",
+        "jugador": "sabi",
+        "victorias": 1,
+        "derrotas": 1,
+        "total_partidas": 2,
+        "porcentaje_victoria": 50.0,
+        "duracion": "1m 29s"
+    },
+    {
+        "fecha": "2025-12-13 16:48:33",
+        "jugador": "sab",
+        "victorias": 1,
+        "derrotas": 0,
+        "total_partidas": 1,
+        "porcentaje_victoria": 100.0,
+        "duracion": "0m 45s"
+    }
+]

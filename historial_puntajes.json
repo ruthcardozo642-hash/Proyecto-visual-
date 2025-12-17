@@ -1,0 +1,38 @@
+[
+    {
+        "fecha": "2025-12-12 19:23:37",
+        "jugador1": "sabi",
+        "jugador2": "samu",
+        "ganador": "sabi",
+        "resultado": "Victoria",
+        "puntaje_j1": 1,
+        "puntaje_j2": 0
+    },
+    {
+        "fecha": "2025-12-12 19:24:32",
+        "jugador1": "sabi",
+        "jugador2": "naye",
+        "ganador": "sabi",
+        "resultado": "Victoria",
+        "puntaje_j1": 1,
+        "puntaje_j2": 0
+    },
+    {
+        "fecha": "2025-12-12 19:28:04",
+        "jugador1": "sabi",
+        "jugador2": "naye",
+        "ganador": "sabi",
+        "resultado": "Victoria",
+        "puntaje_j1": 1,
+        "puntaje_j2": 0
+    },
+    {
+        "fecha": "2025-12-12 19:28:22",
+        "jugador1": "sabi",
+        "jugador2": "naye",
+        "ganador": "sabi",
+        "resultado": "Victoria",
+        "puntaje_j1": 1,
+        "puntaje_j2": 0
+    }
+]
